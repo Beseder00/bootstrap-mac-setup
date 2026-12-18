@@ -61,3 +61,4 @@ fi
 # Save current version
 echo "$CURRENT_VERSION" > "$VERSION_FILE"
 
+
